@@ -145,11 +145,11 @@ function openBot(bot) {
   $("bot-title").textContent = bot.emoji + " " + bot.name;
   $("messages").innerHTML = "";
   histories[bot.id].forEach((m) => addMessage(m.role, m.text));
-  if (!histories[bot.id].length) addMessage("bot", "Imagine you are part of a team of five people who entered a science project competition. Your team has just won first place and received a prize of $100. However, the contributions were not equal: you and one other team member completed 95% of the work, while the remaining three members contributed the rest.
+  if (!histories[bot.id].length) addMessage("bot", `Imagine you are part of a team of five people who entered a science project competition. Your team has just won first place and received a prize of $100. However, the contributions were not equal: you and one other team member completed 95% of the work, while the remaining three members contributed the rest.
 
 Now the team needs to decide how to distribute the prize.
 
-How would you approach this situation? What do you think should be considered when making this decision?");
+How would you approach this situation? What do you think should be considered when making this decision?`);
   show("chat-view");
   $("input").focus();
 }
